@@ -246,8 +246,8 @@
       "sourceType": "github"
     },
     "ui-ux-pro-max": {
-      "commit": "1edeab8d34078fe4d785c80889de447ed1c9fa86",
-      "computedHash": "c34c078103808d90d3c7971bb8a035af89b2a18a9add3be3e02ec58afe0886cf",
+      "commit": "49ae5120aa9109ff6463ec267d07b5f6ad444513",
+      "computedHash": "eac1c7351c73c4e385de566ab8fd88126449ed08e08d960ccac4c08de27782b3",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github"
