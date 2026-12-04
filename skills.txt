@@ -1,0 +1,18 @@
+npx skills add https://github.com/vercel-labs/skills --skill find-skills
+npx skills add https://github.com/mattpocock/skills
+npx skills add https://github.com/anthropics/skills
+
+npx skills add https://github.com/uxpilot-ai/frontend-design-skill --skill ui-design
+npx skills add https://github.com/pbakaus/impeccable
+npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max
+npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-react-best-practices
+npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-composition-patterns
+npx skills add https://github.com/vercel-labs/agent-skills
+npx skills add https://github.com/nutlope/hallmark --skill hallmark
+npx skills add https://github.com/leonxlnx/taste-skill --skill design-taste-frontend
+npx skills add https://github.com/google-labs-code/stitch-skills --skill shadcn-ui
+
+npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser
+npx skills add https://github.com/microsoft/playwright-cli --skill playwright-cli
+npx skills add https://github.com/hugohe3/ppt-master --skill ppt-master
+npx skills add https://github.com/picgo/skills --skill picgo-upload

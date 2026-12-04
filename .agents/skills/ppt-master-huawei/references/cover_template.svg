@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><rect x="0" y="0" width="1279.5" height="720" fill="#FFFFFF"/>
+<g id="shape-2" data-name="Image 0">
+<image href="background.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="none"/>
+</g>
+<g id="shape-3" data-name="Text 0">
+<rect x="127.95" y="144" width="494.76" height="48" fill="none"/>
+<text x="137.55" y="185.07" text-anchor="start" xml:space="preserve" font-family="微软雅黑, sans-serif" font-size="42.67" fill="#1F0203" font-weight="bold"><tspan fill="#1F0203" font-size="42.67" font-weight="bold">{{title}}</tspan></text>
+</g>
+<g id="shape-4" data-name="Text 1">
+<rect x="57.98" y="661" width="94.9" height="21" fill="none"/>
+<text x="67.58" y="679.4" text-anchor="start" xml:space="preserve" font-family="微软雅黑, sans-serif" font-size="16" fill="#1F0203"><tspan fill="#1F0203" font-size="16">Security Level:</tspan></text>
+</g></svg>
